@@ -8,7 +8,7 @@ A full-stack web app that lets faculty upload an Excel sheet of students (marks,
 - **Smart Excel parsing** — automatically locates the header row and detects columns (name, register number, phone, marks/attendance/greetings, remarks) even in messy or irregularly formatted sheets
 - **Auto template detection** — infers whether a sheet is a **Marks**, **Attendance**, or **Greeting/Wishes** report based on column headers, and builds an appropriate message for each
 - **Downloadable templates** — ready-made Excel templates for Attendance, Marks, and Wishes so faculty format data correctly
-- **Bulk SMS/WhatsApp sending** — sends messages sequentially with randomized delay to any HTTP SMS gateway (supports both GET-with-placeholders and POST payload styles)
+- **Bulk SMS** — sends messages sequentially with randomized delay to any HTTP SMS gateway (supports both GET-with-placeholders and POST payload styles)
 - **Live status tracking** — frontend polls send status in real time (Pending / Sent / Failed) with filtering
 - **Phone number normalization** — cleans and standardizes phone numbers (strips symbols, handles leading zeros, preserves country codes)
 
@@ -54,7 +54,7 @@ sms-app/
 
 - Node.js (LTS recommended)
 - npm
-- Access to an SMS/WhatsApp HTTP gateway (e.g. a local gateway app exposing a `/send` endpoint)
+- Access to an SMS HTTP gateway (e.g. a local gateway app exposing a `/send` endpoint)
 
 ### Installation
 
